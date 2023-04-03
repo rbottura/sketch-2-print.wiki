@@ -1,0 +1,1 @@
+Résumé d'un workshop de deux jours avec 5 étudiants de 2e années de design graphique.
