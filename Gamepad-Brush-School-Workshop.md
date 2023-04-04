@@ -1,20 +1,30 @@
-<img width="19%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/affiches/montagne-format.webp"></img>  
-<img width="19%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/affiches/montagne-format.webp"></img>  
-<img width="19%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/affiches/montagne-format.webp"></img>  
-<img width="19%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/affiches/montagne-format.webp"></img>  
+<img width="19%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/affiches/montagne-format.webp"></img>
+<img width="19%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/affiches/potager-format.webp"></img>
+<img width="19%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/affiches/ile-format.webp"></img>
+<img width="19%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/affiches/calme-format.webp"></img>
+<img width="19%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/affiches/plaine-format.webp"></img>  
 
-Résumé d'un workshop de deux jours avec 5 étudiants de 2e années de design graphique.
 
-<img width="20%" alt="zoom sur l'image de montagne" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/closeUP_1.png"></img>
+### Résumé d'un workshop de deux jours avec 5 étudiant.es de 2e années de design graphique.
 
+Prérequis : 
+Un workshop de 2 jours à été planifier avec 2 ami.es pour accompagner des étudiant.es de deuxième annnée de notre école à produire des cartes postales en risographie et presse typographique, mélant fleurs, images de fleurs, timbres florales et insultes. Ma contribution fut d'un autre format même en suivant ces mêmes composants; créer une affiche dans un style carte postale champètre / paysage de vacances en souhaitant quelque chose de mal ou en exprimant une injonction au potentiel destinataire, tout cela à l'aide de sketch-2-print (moder pour l'occasion) & colorKineType.
+
+
+
+Chronologie des évènements :
+
+> collecte de fleurs / timbres
+> scan de fleur
+> ajout du sprite dans colorkinetype
+> sauvegarde (avec plugin) de séquence de png
+> ajout dans sketch-to-print
+> Composition par les étudiants
 
 <img width="35%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/colorkinetype_z_bw.png"></img>
 
 ```js
 function saveCurrentSet() {
-    console.log("caracter index : " + caracterIndex);
-    console.log(ListDataSets[currentSetValue])
-
     let i = 0;
     const renderCanvas = document.querySelector("#render_matter");
 
@@ -31,7 +41,6 @@ function saveCurrentSet() {
         const image = document.createElement("img");
         image.src = dataURL;
         var a = document.createElement('a');
-        // console.log(image)
         a.href = image.src
         a.download = i
         document.body.appendChild(a);
@@ -45,13 +54,12 @@ function saveCurrentSet() {
 
 }
 ```
-<img width="35%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/destra_yellow.png"></img>
-<img width="35%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/garamond_pink.png"></img>
+<img width="100%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/destra_yellow.png"></img>
+<img width="100%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/garamond_pink.png"></img>
 
 <img width="35%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/e_garamond_pink.png"></img>
 
-<img width="35%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/download_bar.png"></img>
+<img width="100%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/download_bar.png"></img>
+<img width="40%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/chrome_download.png"></img>
 
-<img width="35%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/hugo_annote.png"></img>
-
-<img width="35%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/ile.png"></img>
+<img width="50%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/hugo_annote.png"></img>
