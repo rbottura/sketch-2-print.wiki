@@ -14,12 +14,12 @@ Un workshop de 2 jours à été planifier avec 2 ami.es pour accompagner des ét
 
 Chronologie des évènements :
 
-> collecte de fleurs / timbres
-> scan de fleur
-> ajout du sprite dans colorkinetype
-> sauvegarde (avec plugin) de séquence de png
-> ajout dans sketch-to-print
-> Composition par les étudiants
+- collecte de fleurs / timbres
+- scan de fleur
+- ajout du sprite dans colorkinetype
+- sauvegarde (avec plugin) de séquence de png
+- ajout dans sketch-to-print
+- Composition par les étudiants
 
 <img width="35%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/colorkinetype_z_bw.png"></img>
 
@@ -54,12 +54,17 @@ function saveCurrentSet() {
 
 }
 ```
+La fonction ci-dessus permets d'obtenir des fichiers images (png/jpg/webp) comme visible dans les imprimés écran ci-dessous.
 <img width="100%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/destra_yellow.png"></img>
 <img width="100%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/garamond_pink.png"></img>
 
-<img width="35%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/e_garamond_pink.png"></img>
+Zoom sur le "e" de la Garamond Italic générer avec une fleur aux pétales roses.
+<img width="60%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/e_garamond_pink.png"></img>
 
 <img width="100%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/download_bar.png"></img>
 <img width="40%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/chrome_download.png"></img>
 
 <img width="50%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/hugo_annote.png"></img>
+1. Écran lcd en portrait pour un affichage plus ergonomique. 
+2. Ordinateur personnel qui fait tourner colorkinetype, sketchr-2-print et une petite illustration manuel pour les commandes
+3. Un étudiant des Beaux-Arts avec une manette de xbox 360 connecté au pc (2.)
