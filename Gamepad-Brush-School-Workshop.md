@@ -39,3 +39,4 @@ function saveCurrentSet() {
 ```
 
 
+<img width="35%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/hugo_annote.png"></img>
