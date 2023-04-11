@@ -23,18 +23,6 @@ ColorKineType
 La couche de texte proposer par l'application fut utilisé pour la phrase de crédit présente dans un des coins de chaque poster. Mais pour tout éléments typographiques appartenant directement à la composition, il était naturel d'utilisé les caractères générer par ColorKineType. 
 
 
-
-
-Chronologie des évènements :
-
-- Collecte de fleurs / timbres
-- Scanner ces objets
-- Ajout du sprite dans ColorKineType
-- Sauvegarde de séquences de .png
-- Ajout dans sketch-2-print
-- Composition par les étudiants
-
-
 <img width="50%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/hugo_annote.png"></img>
 1. Écran lcd en portrait pour un affichage plus ergonomique. 
 2. Ordinateur personnel qui fait tourner ColorKineType, sketch-2-print et une petite illustration pour les commandes.
