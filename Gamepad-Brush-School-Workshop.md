@@ -17,7 +17,7 @@ Il est important de préciser qu'ils ne l'ont pas utilisé en autonomie complèt
 
 Cette deuxième phase était dirigée par des règles assez larges mais tout de même évocatrices. D'après les mêmes règles évoquées par le workshop en impression typo et riso, imaginer un visuel de carte postale (ici en orientation portrait) de paysages ou de compositions florales avec comme règle imposé de faire apparaitre un timbre et un message (en préférant une insulte) ; en prenant soin de leur présenter 2 idées de composition que j'avais eu pour les guider.
 
-(Pour les fonctionnalités de sauvegarder des "fonts" sous la forme d'un dossier contenant un png par glyph, se référer aux issues du répo ColorKineType)
+(Pour plus de détails sur certains processus de travail, se référer au répo ColorKineType, comme la fonctionnalité de sauvegarder des "fonts" sous la forme d'un dossier contenant un png par glyph)
 
 La couche de texte proposer par l'application fut utilisé pour la phrase de crédit présente dans un des coins de chaque poster. Mais pour tout éléments typographiques appartenant directement à la composition, il était naturel d'utilisé les caractères générer par ColorKineType. 
 
