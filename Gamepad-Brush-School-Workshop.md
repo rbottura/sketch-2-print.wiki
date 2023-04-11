@@ -8,57 +8,34 @@
 ### Résumé d'un workshop de deux jours avec 5 étudiant.es de 2e années de design graphique.
 
 Prérequis : 
-Un workshop de 2 jours à été planifier avec 2 ami.es pour accompagner des étudiant.es de deuxième annnée de notre école à produire des cartes postales en risographie et presse typographique, mélant fleurs, images de fleurs, timbres florales et insultes. Ma contribution utilise ces mêmes composants mais dans l'objectif de créer une affiche dans un style carte postale champètre / paysage de vacances en souhaitant quelque chose de mal ou en exprimant une injonction au potentiel destinataire, tout cela à l'aide de sketch-2-print (moder pour l'occasion) & colorKineType_v2.
+Un workshop de 2 jours a été planifier avec 2 ami.es pour accompagner des étudiant.es de deuxième année de notre école à produire des cartes postales en risographie et presse typographique, mêlant fleurs, images de fleurs, timbres florales et insultes.
+
+
+Les 5 étudiants sont tous passer par une première phase de test uniquement sur la partie canvas. L'occasion de prendre en main l'ergonomie du gamepad et des manipulations possibles avec. Une phase de tâtonnement qui s'est avéré très rapidement très limité. Sans aucunes contraintes de compositions, ils essayaient de trouver ce que l'application cachait comme potentielles images, sans tomber immédiatement dans le littérale, mais cela prend du temps, d’une durée indéterminée car il m'est souvent arrivé de voir apparaitre une forme comme par chance, par sérendipité, impossible de prévenir la prochaine découverte. Dans ce contexte de workshop aux échelles de temps bien maigres, il ne m'était pas permis de laisser un étudiant plus de 20 - 30 min sur l'application pour tester l'outil, alors qu'une phase de production était attendue.
+
+Il est important de préciser qu'ils ne l'ont pas utilisé en autonomie complète, j'étais pour la plupart du temps à côté d'eux, soit silencieux en leur laissant le temps de faire leur propre expérience avec le minimum de parasites, et tantôt en prenant la parole pour essayer de les décomplexer dans leur création.
+
+Cette deuxième phase était dirigée par des règles assez larges mais tout de même évocatrices. D'après les mêmes règles évoquées par le workshop en impression typo et riso, imaginer un visuel de carte postale (ici en orientation portrait) de paysages ou de compositions florales avec comme règle imposé de faire apparaitre un timbre et un message (en préférant une insulte) ; en prenant soin de leur présenter 2 idées de composition que j'avais eu pour les guider.
+
+ColorKineType
+(Pour les fonctionnalités de sauvegarder des "fonts" sous la forme d'un dossier contenant un png par glyph, se référer aux issues du répo associé)
+
+La couche de texte proposer par l'application fut utilisé pour la phrase de crédit présente dans un des coins de chaque poster. Mais pour tout éléments typographiques appartenant directement à la composition, il était naturel d'utilisé les caractères générer par ColorKineType. 
+
+
+
 
 Chronologie des évènements :
 
-- collecte de fleurs / timbres
-- scanner ces objets
-- ajout du sprite dans ColorKineType
-- sauvegarde (avec plugin) de séquences de .png
-- ajout dans sketch-2-print
+- Collecte de fleurs / timbres
+- Scanner ces objets
+- Ajout du sprite dans ColorKineType
+- Sauvegarde de séquences de .png
+- Ajout dans sketch-2-print
 - Composition par les étudiants
 
-<img width="35%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/colorkinetype_z_bw.png"></img>
-
-```js
-function saveCurrentSet() {
-    let i = 0;
-    const renderCanvas = document.querySelector("#render_matter");
-    var id = setInterval(() => {
-        if (i >= ListDataSets[currentSetValue].jsondata.length) {
-          clearInterval(id);
-          return;
-        }
-        const dataURL = renderCanvas.toDataURL();
-        const image = document.createElement("img");
-        image.src = dataURL;
-        var a = document.createElement('a');
-        a.href = image.src
-        a.download = i
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
-        i++;
-        // 38 = keycode "ArrowUp", mimant l'effet d'appuyer sur la touche "fleche du haut" pour accéder à la lettre suivante.
-        showLetter(38);
-    
-    }, 300)
-
-}
-```
-La fonction ci-dessus permets d'obtenir des fichiers images (png/jpg/webp) comme visible dans les imprimés écran ci-dessous.
-<img width="49%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/destra_yellow.png"></img>
-<img width="49%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/garamond_pink.png"></img>
-
-Zoom sur le "e" de la Garamond Italic générer avec une fleur aux pétales roses.
-<img width="60%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/e_garamond_pink.png"></img>
-
-!! ATTENTION !! la barre de téléchargement vient rogner des pixels de la fenêtre d'affichage, donc dans le cas d'un rechargement de la page sans supression de cette barre, la hauteur du client sera considérablement réduite, donc 100vh sans barre de téléchargement vaudrait 763px, 100vh avec = 706px. Pour éviter d'être affecté par ce problème, ma solution est d'utiliser une extension chrome nommé : "Always Clear Downloads in Chrome" qui permets de complétement desactiver l'apparition de ce bandeau.
-<img width="100%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/download_bar.png"></img>
-<img width="40%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/chrome_download.png"></img>
 
 <img width="50%" src="https://github.com/rbottura/sketch-2-print/blob/main/doc_img/workshop/hugo_annote.png"></img>
 1. Écran lcd en portrait pour un affichage plus ergonomique. 
-2. Ordinateur personnel qui fait tourner colorkinetype, sketchr-2-print et une petite illustration manuel pour les commandes
-3. Un étudiant des Beaux-Arts avec une manette de xbox 360 connecté au pc (2.)
+2. Ordinateur personnel qui fait tourner ColorKineType, sketch-2-print et une petite illustration pour les commandes.
+3. Un étudiant des Beaux-Arts avec une manette de xbox 360 connecté au pc (2.).
